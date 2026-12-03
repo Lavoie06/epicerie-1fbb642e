@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="fr-CA"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8">
-<!-- Semaine du 30 nov. 2026 (W48) -->
+<!-- Semaine du 7 déc. 2026 (W49 des circulaires, 3-9 déc.) -->
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Notre épicerie ♡</title>
 <meta name="theme-color" content="#fbf6f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#221c1e" media="(prefers-color-scheme: dark)">
@@ -50,84 +50,87 @@ textarea{width:100%;min-height:220px;border:1px solid var(--bd);border-radius:20
 .shopm header,.shopm nav{display:none}.shopm body,body.shopm{padding-bottom:30px}.shopbar{display:flex;justify-content:space-between;align-items:center;padding-top:calc(env(safe-area-inset-top) + 14px)}.shoph{font:400 38px var(--serif);margin:10px 6px 0}
 .big .it{font-size:22px;min-height:76px;padding:16px 22px}.big .ck{width:34px;height:34px}.big .it.on .ck:after{width:9px;height:16px}.big .q{font-size:15px}
 </style></head><body>
-<header><div><h1 id="ti">Épicerie</h1><div class="sub">Semaine du 30 nov. au 6 déc. 2026</div></div><button type="button" class="shr" onclick="shareApp()" aria-label="Partager l'app"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></button></header>
+<header><div><h1 id="ti">Épicerie</h1><div class="sub">Semaine du 7 au 13 déc. 2026</div></div><button type="button" class="shr" onclick="shareApp()" aria-label="Partager l'app"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></button></header>
 <main id="m"></main><div class="toast" id="to"></div>
 <nav><button type="button" id="t1" onclick="tab('e')"><b>♡</b>Épicerie</button><button type="button" id="t2" onclick="tab('m')"><b>❀</b>Menus</button><button type="button" id="t3" onclick="tab('p')"><b>☾</b>Prép</button><button type="button" id="t4" onclick="tab('n')"><b>✎</b>Notes</button></nav>
 <script>
 const SRC="<!DOCTYPE html>\n"+document.documentElement.outerHTML;
-// Prix réels (circulaires du jeu. 26 nov. au mer. 2 déc. 2026, voir semaine-2026-11-30.md). null = prix non vérifié.
+// Prix réels (circulaires du jeu. 3 au mer. 9 déc. 2026; Besson du 30 nov. au 5 déc., voir semaine-2026-12-07.md). null = prix non vérifié.
 const P={
 // [magasin, prix vérifié (null = non vérifié), 1 = spécial circulaire, note]
-poitrines:["Chez Besson",null,0,"Aucun spécial cette semaine (prix estimé) · viande seulement chez Besson ou Metro"],
-filetPorc:["Chez Besson",null,0,"Aucun spécial cette semaine (prix estimé) · viande seulement chez Besson ou Metro"],
-jambon:["Metro","11,99 $ / 550 g",1,"Jambon fumé P'tit Caprice Lafleur 550 g (rég. 15,49 $)"],
-pouletEntier:["Metro","4,99 $/lb",1,"Poulet de grain Mieux-être Naturalia (rég. 5,99 $/lb)"],
-cuisses:["Chez Besson",null,0,"Aucun spécial cette semaine (prix estimé) · viande seulement chez Besson ou Metro"],
-boeufHache:["Metro","4,97 $/lb",1,"Bœuf haché maigre (rég. 9,79 $/lb)"],
-cotelettes:["Metro","2,99 $/lb",1,"Côtelettes de porc frais désossées (rég. 7,49 $/lb)"],
-epaulePorc:["Chez Besson",null,0,"Aucun spécial cette semaine (prix estimé) · viande seulement chez Besson ou Metro"],
-saucisses:["Chez Besson",null,0,"Aucun spécial cette semaine (prix estimé) · viande seulement chez Besson ou Metro"],
-pilons:["Metro","3,99 $/lb",1,"Pilons de poulet frais (rég. 4,99 $/lb)"],
-hautsCuisse:["Metro","8,99 $/lb",1,"Hauts de cuisse de poulet frais désossés (rég. 9,49 $/lb) · aucun spécial poitrines cette semaine (Naturalia 10,99 $/lb) · pour samedi-dimanche : congeler"],
-pouletBBQ:["Metro",null,0,"Aucun spécial cette semaine (prix estimé) · viande seulement chez Besson ou Metro"],
-croquettes:["Metro","14,99 $ / 700-750 g",1,"Portions de poulet panées style pub Janes (13,99 $ membre Metro & Moi)"],
-tourtiereSH:["Metro",null,0,"Aucun spécial cette semaine (prix estimé) · viande seulement chez Besson ou Metro"],
-pateTarte:["Metro","3,99 $ / 1 kg",1,"Pâte à tarte Chef Dumas (ou autre marque annoncée) 1 kg (rég. 7,49 $)"],
-laitue:["Metro","2,99 $",1,"Cœurs de laitue romaine (rég. 6,99 $)"],
+poitrines:["Metro","8,99 $/lb",1,"Poitrines de poulet frais désossées (rég. 9,07 $/lb : presque le prix régulier, mais c'est le poulet désossé le moins cher permis cette semaine) · pour jeudi : congeler ou garder au plus froid"],
+filetPorc:["Metro","5,99 $/lb",1,"Filets de porc frais (rég. 7,69 $/lb)"],
+jambon:["Metro","9,99 $ / 600-700 g",1,"Jambon fumé Maple Leaf ou Schneiders 600-700 g"],
+pouletEntier:["Metro","4,49 $/lb",1,"Poulet entier frais ≈ 2 kg (rég. 4,99 $/lb)"],
+cuisses:["Metro",null,0,"Aucun spécial cette semaine (prix estimé) · viande seulement chez Besson ou Metro"],
+boeufHache:["Metro",null,0,"Aucun spécial cette semaine (prix estimé) · viande seulement chez Besson ou Metro"],
+cotelettes:["Metro","4,99 $/lb",1,"Côtelettes de porc frais (rég. 6,99 $/lb)"],
+epaulePorc:["Metro","3,99 $/lb",1,"Rôti d'épaule picnic de porc (rég. 4,99 $/lb) · Besson : rôti de cuisse de porc 2,99 $/lb d'ici sam. 5"],
+saucisses:["Metro",null,0,"Aucun spécial cette semaine (prix estimé) · viande seulement chez Besson ou Metro"],
+pilons:["Metro",null,0,"Aucun spécial cette semaine (prix estimé) · viande seulement chez Besson ou Metro"],
+hautsCuisse:["Metro",null,0,"Aucun spécial cette semaine (prix estimé) · viande seulement chez Besson ou Metro"],
+pouletBBQ:["Metro","2 pour 25 $",1,"Poulet entier cuit et chaud Mieux-être Naturalia 1 kg (12,50 $ ch.) · l'acheter lundi ou mardi (spécial jusqu'au mer. 9)"],
+croquettes:["Metro","9,99 $ / 550-600 g",1,"Portions de poulet panées St-Hubert 550-600 g · se gardent au congélo"],
+tourtiereSH:["Metro","8,99 $ / 675-825 g",1,"Tourtières St-Hubert (ou pâté à la viande Montana's, Swiss Chalet)"],
+pateTarte:["Metro",null,0,"Aucun spécial trouvé cette semaine (prix estimé)"],
+laitue:["IGA","5,99 $",1,"Cœurs de romaine (rég. 7,99 $)"],
 farine:["IGA",null,0,"Aucun spécial trouvé cette semaine (prix estimé)"],
-pizzaSurg:["Maxi","3,47 $ / 288-410 g",1,"Pizza Dr. Oetker Ristorante ou Casa di Mama (Metro 4,99 $)"],
-painsHotdog:["Metro",null,0,"Aucun spécial trouvé cette semaine (prix estimé)"],
-painsBurger:["Metro",null,0,"Aucun spécial trouvé cette semaine (prix estimé)"],
-pitas:["Maxi",null,0,"Aucun spécial trouvé cette semaine (prix estimé)"],
-patates:["Maxi","4,00 $ / 10 lb",1,"Pommes de terre jaunes, rouges ou Russet 10 lb (Metro 4,98 $)"],
-oignons:["Metro","0,99 $ / 2 lb",1,"Oignons jaunes 2 lb"],
-carottes:["Metro","0,99 $ / 2 lb",1,"Carottes 2 lb · 2 sacs pour la semaine"],
-coco:["Metro","2,99 $ / 398 ml",1,"Lait de coco Haiku (2,49 $ membre Metro & Moi)"],
-sauceTomate:["Maxi",null,0,"Aucun spécial trouvé cette semaine (prix estimé)"],
-saucePizza:["IGA","2,97 $ / 218-600 ml",1,"Sauce à pizza Classico (Metro : Gattuso 3,29 $)"],
-tomates:["Maxi","1,66 $ / 796 ml",1,"Tomates en conserve Unico 796 ml"],
-haricots:["Maxi","1,66 $ / 540 ml",1,"Légumineuses en conserve Unico 540 ml"],
-concombres:["Metro",null,0,"Concombres des Serres Toundra seulement (jamais de mini) · aucun spécial Toundra trouvé (concombres anglais 1,99 $ au Maxi, serre non précisée) : prix non vérifié"],
-poivrons:["Maxi","5,99 $ / 3 un.",1,"Poivrons doux Délices du marché, 3 un. · 2 paquets pour la semaine"],
-brocoli:["Maxi","2,49 $",1,"Couronne de brocoli (IGA : 2 pour 4,98 $)"],
+pizzaSurg:["Maxi",null,0,"Aucun spécial trouvé cette semaine (prix estimé)"],
+painsHotdog:["Metro","3,99 $",1,"Pains à hot-dog Selection (2,99 $ membre Metro & Moi)"],
+painsBurger:["Metro","3,99 $",1,"Pains à hamburger Selection (2,99 $ membre Metro & Moi)"],
+pitas:["Metro","1,99 $ / 225 g",1,"Pitas 225 g (rég. 2,69 $)"],
+patates:["Maxi","4,88 $ / 10 lb",1,"Pommes de terre Russet 10 lb (Metro : 4,98 $)"],
+oignons:["Maxi","2,48 $ / 3 lb",1,"Oignons jaunes 3 lb"],
+carottes:["Maxi","2,48 $ / 3 lb",1,"Carottes 3 lb · 1 sac suffit cette semaine (IGA : 10 lb à 4,00 $)"],
+coco:["Metro",null,0,"Aucun spécial trouvé cette semaine (prix estimé)"],
+sauceTomate:["IGA","2,97 $ / 410-600 ml",1,"Sauce pour pâtes Classico"],
+saucePizza:["Metro","2,97 $ / 218-600 ml",1,"Sauce à pizza Classico (rég. 6,29 $)"],
+tomates:["Maxi",null,0,"Aucun spécial trouvé cette semaine (prix estimé)"],
+haricots:["IGA","1,99 $ / 540 ml",1,"Légumineuses Primo 540 ml (rég. 2,59 $)"],
+concombres:["Metro",null,0,"Concombres des Serres Toundra seulement (jamais de mini) · aucun spécial Toundra trouvé : prix non vérifié"],
+poivrons:["Maxi","5,88 $ / 3 un.",1,"Poivrons doux Délices du marché, 3 un."],
+brocoli:["Maxi","1,48 $",1,"Couronne de brocoli (Metro : 2,44 $)"],
 celeri:["Metro",null,0,"Aucun spécial trouvé cette semaine (prix estimé)"],
-chou:["Maxi",null,0,"Aucun spécial trouvé cette semaine (prix estimé)"],
+chou:["IGA","0,79 $/lb",1,"Chou vert"],
 mais:["Maxi",null,0,"Aucun spécial trouvé cette semaine (prix estimé)"],
-soupeTomate:["Maxi","0,67 $ / 284 ml",1,"Soupe aux tomates Aylmer 284 ml"],
-bouillon:["Maxi",null,0,"Aucun spécial trouvé cette semaine (prix estimé)"],
-bbq:["Maxi",null,0,"Aucun spécial trouvé cette semaine (prix estimé)"],
-teriyaki:["IGA","3,99 $ / 341-380 ml",1,"Sauce à cuisson pour sauté VH (prendre Teriyaki)"],
-riz:["Maxi","10,00 $ / 6,8 kg",1,"Riz au jasmin Tastie 6,8 kg · un sac pour la semaine (le reste en réserve)"],
-naan:["IGA",null,0,"Aucun spécial trouvé cette semaine (prix estimé)"],
-pateePizza:["Maxi","5,00 $ / 580 g",1,"Croûte à pizza Chef Dumas surgelée 580 g"],
-frites:["Maxi","3,00 $ / 454-800 g",1,"McCain Superfries 454-800 g"],
-mozza:["Maxi","6,00 $ / 400-500 g",1,"Fromage mozzarella P'tit Québec 400/500 g · prendre le 500 g"],
-fromageRape:["Metro","5,99 $",1,"Fromage râpé Selection"],
-fromageTr:["Maxi","3,33 $ / 410 g",1,"Tranches de fromage fondu cheddar Black Diamond 410 g"],
-cremeSure:["Metro","3,99 $ / 500 ml",1,"Crème sure Sealtest 500 ml (rég. 5,29 $)"],
-oeufs:["IGA","2,79 $",1,"Œufs bruns Lovo poules en liberté (rég. 4,29 $) · format non indiqué (douzaine présumée, à vérifier)"],
-lait:["IGA","4,99 $ / 2 L",1,"Lait Natrel finement filtré 2 L"],
-beurre:["IGA","4,77 $ / 454 g",1,"Beurre Compliments 454 g (rég. 6,49 $) · Maxi : Lactantia 4,97 $"],
-macaronis:["Metro","2,49 $ / 375-900 g",1,"Pâtes Primo (prendre le 900 g) · IGA : Compliments 0,99 $ membre, format non indiqué"],
-spaghetti:["Metro","2,49 $ / 375-900 g",1,"Pâtes Primo (prendre le 900 g)"],
+soupeTomate:["Maxi",null,0,"Aucun spécial trouvé cette semaine (prix estimé)"],
+bouillon:["IGA","1,99 $ / 900 ml",1,"Bouillon Campbell's 900 ml"],
+bbq:["Maxi","4,29 $ / 480 ml",1,"Sauce barbecue Grace 480 ml"],
+teriyaki:["IGA",null,0,"Aucun spécial trouvé cette semaine (prix estimé)"],
+riz:["Metro","3,99 $",1,"Riz Selection (format non indiqué) · il devrait rester du gros sac de la semaine passée : voir Garde-manger"],
+naan:["Maxi","5,50 $ / 400 g",1,"Bouchées naan PC 400 g"],
+pateePizza:["Maxi",null,0,"Aucun spécial trouvé cette semaine (prix estimé)"],
+frites:["Maxi","2,88 $ / 454-800 g",1,"Frites McCain 454-800 g (prendre les 800 g)"],
+mozza:["Maxi","5,88 $ / 500 g",1,"Mozzarellaissima Saputo 500 g"],
+fromageRape:["Maxi","5,88 $ / 250-400 g",1,"Fromage râpé PC 250-400 g"],
+fromageTr:["Maxi","3,99 $ / 390 g",1,"Tranches de fromage fondu Kraft Extra Cheddar 390 g"],
+cremeSure:["Metro",null,0,"Aucun spécial trouvé cette semaine (prix estimé)"],
+oeufs:["Maxi","5,88 $ / 18",1,"Œufs Lovo 18 un."],
+lait:["Maxi","4,88 $ / 2 L",1,"Lait Lactantia PurFiltre 1,52/2 L (prendre le 2 L) · IGA : 4,99 $"],
+beurre:["Metro","4,99 $",1,"Beurre Selection (4,44 $ membre Metro & Moi) · format non indiqué"],
+macaronis:["Maxi","0,98 $ / 700-750 g",1,"Pâtes Primo 700/750 g"],
+spaghetti:["Maxi","0,98 $ / 700-750 g",1,"Pâtes Primo 700/750 g · prendre 3 paquets"],
 lasagnes:["Maxi",null,0,"Aucun spécial trouvé cette semaine (prix estimé)"],
-soya:["IGA","3,99 $ / 341-380 ml",1,"Sauce soya VH"],
+soya:["IGA",null,0,"Aucun spécial trouvé cette semaine (prix estimé)"],
 tzatziki:["IGA",null,0,"Aucun spécial trouvé cette semaine (prix estimé)"],
-sauceBrune:["IGA",null,0,"Aucun spécial trouvé cette semaine (prix estimé)"],
-erable:["Maxi","5,97 $ / 540 ml",1,"Sirop d'érable Émilie 540 ml"],
+sauceBrune:["IGA","3 pour 4,98 $",1,"Mélange à sauce Knorr (prendre la sauce brune / poutine), 1,66 $ ch."],
+erable:["Maxi",null,0,"Aucun spécial trouvé cette semaine (prix estimé)"],
 eggrolls:["IGA",null,0,"Aucun spécial trouvé cette semaine (prix estimé)"],
-painTranche:["Maxi",null,0,"Aucun spécial pain tranché cette semaine : prix estimé (≈ 4 $ le pain)"],
-tortillas:["Metro","6,49 $",1,"Tortillas Pom (5,99 $ membre Metro & Moi)"],
-fromageGrains:["Maxi",null,0,"Aucun spécial trouvé cette semaine (prix estimé)"],
-cariRouge:["Maxi",null,0,"Pâte de cari rouge douce : aucun spécial trouvé (prix estimé) · très peu pour les enfants"],
+painTranche:["Metro","2 pour 6 $ / 475 g",1,"Pain tranché 475 g (3,00 $ ch.)"],
+tortillas:["Maxi","1,00 $ / 610 g",1,"Tortillas POM 610 g (rég. 2,00 $) · en prendre 2 de plus pour le congélo"],
+fromageGrains:["Maxi",null,0,"Aucun spécial fromage en grains trouvé cette semaine (prix estimé)"],
+cariRouge:["Maxi",null,0,"Aucun spécial trouvé cette semaine (prix estimé)"],
 epicesCari:["Maxi",null,0,"Aucun spécial trouvé cette semaine (prix estimé)"],
 sauceTao:["Maxi",null,0,"Aucun spécial trouvé cette semaine (prix estimé)"],
 fecule:["Maxi",null,0,"Aucun spécial trouvé cette semaine (prix estimé)"],
-cesar:["Maxi",null,0,"Aucun spécial trouvé cette semaine (prix estimé)"],
+cesar:["Maxi","3,25 $ / 425 ml",1,"Vinaigrette Kraft 425 ml (prendre la César, saveur à vérifier en magasin)"],
 mielMoutarde:["Maxi",null,0,"Aucun spécial trouvé cette semaine (prix estimé)"],
-chapelure:["Metro",null,0,"Aucun spécial trouvé cette semaine (prix estimé)"],
-sauceBesson:["Chez Besson",null,0,"Salon de la viande : lun.-mer. 8 h 30-17 h 30, jeu.-ven. 8 h 30-19 h, sam. 8 h 30-17 h, FERMÉ le dimanche"],
-patePoulet:["Metro","2 pour 16 $",1,"Pâtés au poulet Irrésistible 600-635 g (8,00 $ ch.)"]
+chapelure:["Metro","5,99 $ / 400 g",1,"Chapelure P'tite Abeille Christie 400 g"],
+sauceBesson:["Chez Besson",null,0,"Sauce spaghetti Besson : prix non vérifié · salon de la viande : lun.-mer. 8 h 30-17 h 30, jeu.-ven. 8 h 30-19 h, sam. 8 h 30-17 h, FERMÉ le dimanche (l'acheter samedi)"],
+patePoulet:["Metro",null,0,"Aucun spécial cette semaine (prix estimé) · viande seulement chez Besson ou Metro"],
+crapaudine:["Metro","5,49 $/lb",1,"Poulet en crapaudine Irrésistible ≈ 1,3 kg (rég. 6,99 $/lb)"],
+tourtBesson:["Chez Besson","10,99 $ ch.",1,"Tourtière Besson non cuite congelée 900 g · spécial du 30 nov. au 5 déc. : acheter d'ici sam. 5 (fermé le dimanche), garder au congélo"],
+petitesPatates:["Metro","0,99 $ / 3 lb",1,"Petites pommes de terre 3 lb"]
 };
 const RY={viande:"Viandes",legume:"Fruits et légumes",laitier:"Produits laitiers et œufs",surgele:"Surgelés",epicerie:"Épicerie sèche",boulangerie:"Boulangerie",collation:"Collations",reserve:"Réserves 📦",besson:"Comptoir Besson",maison:"Maison et bébé"};
 // i: [clé, nom, qté, rayon]
@@ -137,14 +140,14 @@ const R=[
 {id:"thaiPorc",n:"Sauté thaï doux au porc, lait de coco et riz aux légumes",i:[I("filetPorc","Filets de porc","4 (~2 kg)","viande"),I("coco","Lait de coco","2 boîtes","epicerie"),I("cariRouge","Pâte de cari rouge (doux, facultatif)","1 c. à soupe","epicerie"),I("poivrons","Poivrons","1 sac","legume"),I("brocoli","Brocoli","2","legume"),I("riz","Riz","6 tasses","epicerie"),I("bouillon","Bouillon de poulet","1 L","epicerie"),I("soya","Sauce soya","1","epicerie")],s:["Cuire le riz dans le bouillon","Trancher le porc mince, le saisir à feu vif, réserver","Sauter poivrons et brocoli, ajouter coco, soya et un peu de cari (portion enfants avant le cari), remettre le porc, mijoter 5 min"]},
 {id:"tourtiereSH",n:"Tourtières St-Hubert et crudités",i:[I("tourtiereSH","Tourtières St-Hubert","4","surgele"),I("concombres","Concombres Serres Toundra","2","legume"),I("carottes","Carottes","1 lb","legume")],s:["Four 400 °F selon la boîte (≈ 45-60 min)","Couper concombres et carottes en bâtonnets","Servir avec ketchup aux fruits ou betteraves"]},
 {id:"pouletErable",n:"Pilons de poulet à l'érable, patates et carottes",i:[I("pilons","Pilons de poulet","~3,5 kg (≈ 24)","viande"),I("erable","Sirop d'érable","½ tasse","epicerie"),I("patates","Pommes de terre (en quartiers)","10 lb (1 sac)","legume"),I("carottes","Carottes","2 lb","legume")],s:["Badigeonner les pilons d'érable et d'ail","Patates en quartiers et carottes en bâtonnets autour","Four 400 °F, 45 min, retourner à mi-cuisson"]},
-{id:"spaghetti",n:"Spaghetti italien, sauce Besson",i:[I("sauceBesson","Sauce spaghetti Besson","~2 L","besson"),I("spaghetti","Spaghetti","1,8 kg","epicerie"),I("mozza","Fromage mozzarella (le reste au congélo)","1 kg","laitier")],s:["Cuire les pâtes","Réchauffer la sauce Besson","Servir avec mozzarella râpée"]},
+{id:"spaghetti",n:"Spaghetti italien, sauce Besson",i:[I("sauceBesson","Sauce spaghetti Besson","~2 L","besson"),I("spaghetti","Spaghetti","3 paquets (≈ 2,2 kg)","epicerie"),I("mozza","Fromage mozzarella (le reste au congélo)","1 kg","laitier")],s:["Cuire les pâtes","Réchauffer la sauce Besson","Servir avec mozzarella râpée"]},
 {id:"porcRiz",n:"Côtelettes de porc et riz aux légumes",i:[I("cotelettes","Côtelettes de porc","14 (~4 kg)","viande"),I("riz","Riz","6 tasses","epicerie"),I("poivrons","Poivrons","1 sac","legume"),I("brocoli","Brocoli","2","legume"),I("oignons","Oignons","1","legume"),I("soya","Sauce soya","1","epicerie")],s:["Cuire le riz dans le bouillon","Sauter les légumes avec soya, mélanger au riz","Poêler les côtelettes 4 min/côté"]},
 {id:"nouilles",n:"Nouilles chinoises au poulet + egg rolls",i:[I("pouletHache","Poulet haché","4 × 454 g","viande"),I("lomein","Nouilles lo mein","4 paquets","epicerie"),I("carottes","Carottes","1 lb","legume"),I("celeri","Céleri","1","legume"),I("brocoli","Brocoli","1","legume"),I("soya","Sauce soya","1","epicerie"),I("hoisin","Sauce hoisin","1","epicerie"),I("eggrolls","Pâtés impériaux surgelés","2 boîtes","surgele")],s:["Egg rolls au four selon la boîte","Dorer le poulet, ajouter légumes","Ajouter nouilles cuites, soya et hoisin"]},
 {id:"pilons",n:"Pilons de poulet BBQ, frites et crudités",i:[I("pilons","Pilons de poulet","~3,5 kg (≈ 24)","viande"),I("bbq","Sauce BBQ","1","epicerie"),I("frites","Frites surgelées","3 sacs (800 g)","surgele"),I("concombres","Concombres Serres Toundra","2","legume"),I("carottes","Carottes","1 lb","legume")],s:["Enrober les pilons de sauce BBQ","Four 425 °F, 40 min, retourner à mi-cuisson","Frites au four en même temps, crudités en bâtonnets"]},
 {id:"macaroni",n:"Macaroni au bœuf",i:[I("boeufHache","Bœuf haché","3 lb","viande"),I("macaronis","Macaronis","1,8 kg","epicerie"),I("tomates","Tomates en dés","2 boîtes","epicerie"),I("soupeTomate","Soupe aux tomates","1 boîte","epicerie"),I("oignons","Oignons","2","legume"),I("poivrons","Poivron","1","legume"),I("mozza","Fromage mozzarella","500 g","laitier")],s:["Dorer bœuf et oignons","Ajouter tomates, soupe, poivron, mijoter 15 min","Mélanger aux pâtes, fromage, gratiner"]},
 {id:"lanieres",n:"Lanières de poulet maison et crudités",i:[I("poitrines","Poitrines de poulet","2,5 kg","viande"),I("oeufs","Œufs","4","laitier"),I("chapelure","Chapelure / flocons de maïs","1 boîte","epicerie"),I("farine","Farine","1 tasse","epicerie"),I("carottes","Carottes","1 lb","legume"),I("concombres","Concombres Serres Toundra","3","legume"),I("mielMoutarde","Sauce miel-moutarde","1","epicerie")],s:["Couper en lanières","Farine → œuf → chapelure","Four 425 °F, 20 min, servir avec crudités"]},
 {id:"lasagne",n:"Lasagne à la viande, sauce Besson",i:[I("boeufHache","Bœuf haché","3 lb","viande"),I("sauceBesson","Sauce spaghetti Besson","~2 L","besson"),I("lasagnes","Pâtes à lasagne","2 boîtes","epicerie"),I("ricotta","Ricotta","2 × 475 g","laitier"),I("mozza","Fromage mozzarella","2 sacs (≈ 1,2 kg)","laitier")],s:["Dorer le bœuf avec un oignon, ajouter la sauce Besson","Monter 2 plats : pâtes/sauce/ricotta/mozza, finir avec mozza","Four 375 °F, 50 min (1 plat pour souper, 1 pour les dîners ou le congélo)"]},
-{id:"poutine",n:"Poutine maison au poulet",i:[I("frites","Frites Cavendish","4 sacs (800 g)","surgele"),I("fromageGrains","Fromage en grains","1 kg","laitier"),I("sauceBrune","Sauce brune","3 sachets","epicerie"),I("poitrines","Poitrines de poulet","1,5 kg","viande")],s:["Frites au four","Poulet grillé en dés","Monter : frites, fromage, poulet, sauce chaude"]},
+{id:"poutine",n:"Poutine maison au poulet",i:[I("frites","Frites McCain","4 sacs (800 g)","surgele"),I("fromageGrains","Fromage en grains","1 kg","laitier"),I("sauceBrune","Sauce brune","3 sachets","epicerie"),I("poitrines","Poitrines de poulet","1 kg","viande")],s:["Frites au four","Poulet grillé en dés","Monter : frites, fromage, poulet, sauce chaude"]},
 {id:"tourtiere",n:"Tourtière",i:[I("porcHache","Porc haché","2 lb","viande"),I("boeufHache","Bœuf haché","2 lb","viande"),I("pateTarte","Pâte à tarte","4 abaisses","surgele"),I("patates","Pommes de terre","2 lb","legume"),I("oignons","Oignons","2","legume")],s:["Cuire viandes, oignons, épices, purée de patates","Remplir 2 tourtières","Four 400 °F, 40 min"]},
 {id:"hotdogs",n:"Hot-dogs au poulet et salade de chou",i:[I("saucisses","Saucisses fumées au poulet Besson","3 paquets de 454 g","viande"),I("painsHotdog","Pains à hot-dog","2 paquets de 12","boulangerie"),I("chou","Chou vert (salade de chou)","1 gros","legume"),I("carottes","Carottes (salade de chou)","½ lb","legume")],s:["Râper chou et carottes, mayo + vinaigre + sucre (la veille, c'est meilleur)","Saucisses à l'eau 5 min ou au BBQ","Pains toastés; restes de saucisses tranchées dans les lunchs"]},
 {id:"thai",n:"Poulet thaï doux au lait de coco",i:[I("hautsCuisse","Hauts de cuisse de poulet désossés","2 kg","viande"),I("coco","Lait de coco","3 boîtes","epicerie"),I("cariRouge","Pâte de cari rouge (doux)","1 pot","epicerie"),I("poivrons","Poivrons","1 sac","legume"),I("riz","Riz jasmin","6 tasses","epicerie")],s:["Dorer le poulet en cubes","Ajouter cari (peu pour les enfants), coco, poivrons","Mijoter 15 min, servir sur riz"]},
@@ -155,7 +158,7 @@ const R=[
 {id:"pouletParm",n:"Poulet pané gratiné à la mozzarella, spaghetti sauce Besson",i:[I("poitrines","Poitrines de poulet","2 kg","viande"),I("chapelure","Chapelure","1","epicerie"),I("sauceBesson","Sauce spaghetti Besson","~1,5 L","besson"),I("mozza","Fromage mozzarella","500 g","laitier"),I("spaghetti","Spaghetti","900 g","epicerie")],s:["Paner les poitrines, four 20 min","Couvrir de sauce Besson et mozza, gratiner","Servir sur spaghetti"]},
 {id:"pateChinoisPoulet",n:"Pâté chinois au poulet haché",i:[I("pouletHache","Poulet haché","4 × 454 g","viande"),I("mais","Maïs en crème","2 boîtes","epicerie"),I("patates","Pommes de terre","5 lb","legume"),I("oignons","Oignons","1","legume")],s:["Dorer poulet et oignon","Maïs, puis purée","Four 375 °F, 30 min"]},
 {id:"brochettesPoulet",n:"Brochettes de poulet souvlaki et riz",i:[I("poitrines","Poitrines de poulet","2,5 kg","viande"),I("souvlaki","Marinade souvlaki","1","epicerie"),I("riz","Riz","6 tasses","epicerie"),I("tzatziki","Tzatziki","1","laitier"),I("pitas","Pitas","2 paquets","boulangerie")],s:["Mariner le poulet en cubes","Brochettes au four/BBQ 15 min","Riz, pitas et tzatziki"]},
-{id:"pouletCesar",n:"Wraps poulet César",i:[I("poitrines","Poitrines de poulet","2 kg","viande"),I("tortillas","Tortillas","2 paquets","boulangerie"),I("laitue","Laitue romaine","2","legume"),I("cesar","Vinaigrette César","1","epicerie")],s:["Griller le poulet, trancher","Mélanger laitue et vinaigrette","Rouler en wraps"]},
+{id:"pouletCesar",n:"Wraps poulet César",i:[I("poitrines","Poitrines de poulet","2 kg","viande"),I("tortillas","Tortillas","2 paquets","boulangerie"),I("laitue","Cœurs de romaine","1 paquet","legume"),I("cesar","Vinaigrette César","1","epicerie")],s:["Griller le poulet, trancher","Mélanger laitue et vinaigrette","Rouler en wraps"]},
 {id:"porcEffiloche",n:"Porc effiloché BBQ en burgers",i:[I("epaulePorc","Épaule de porc","2 kg","viande"),I("bbq","Sauce BBQ","1","epicerie"),I("painsBurger","Pains à burger","2 paquets","boulangerie"),I("chou","Salade de chou","1","legume")],s:["Mijoteuse 8 h avec BBQ","Effilocher","Servir en burgers avec chou"]},
 {id:"filetPorc",n:"Filet de porc à l'érable et riz aux légumes",i:[I("filetPorc","Filets de porc","4 (~2 kg)","viande"),I("erable","Sirop d'érable","¼ tasse","epicerie"),I("riz","Riz","6 tasses","epicerie"),I("poivrons","Poivrons","1 sac","legume"),I("brocoli","Brocoli","1","legume")],s:["Saisir les filets, badigeonner d'érable","Four 400 °F, 20 min","Riz sauté aux légumes"]},
 {id:"burgers",n:"Burgers de bœuf maison",i:[I("boeufHache","Bœuf haché","3 lb","viande"),I("painsBurger","Pains à burger","2 paquets","boulangerie"),I("fromageTr","Fromage en tranches","1","laitier"),I("frites","Frites surgelées","2 sacs","surgele")],s:["Façonner 12 galettes","Poêle ou BBQ 4 min/côté","Frites au four"]},
@@ -166,8 +169,10 @@ const R=[
 {id:"macChinois",n:"Macaroni chinois au porc haché",i:[I("porcHache","Porc haché","3 lb","viande"),I("macaronis","Macaronis","1,8 kg (4 paquets de 454 g)","epicerie"),I("celeri","Céleri","1","legume"),I("oignons","Oignons","2","legume"),I("soya","Sauce soya","½ bouteille","epicerie"),I("bouillon","Bouillon de poulet","1 L","epicerie")],s:["Cuire les macaronis al dente","Dorer le porc avec oignons et céleri émincés","Ajouter bouillon, soya et une c. à soupe de cassonade, mélanger aux pâtes, mijoter 5 min"]},
 {id:"pouletBeurre",n:"Poulet au beurre doux (pas piquant), riz et pains naan",i:[I("hautsCuisse","Hauts de cuisses de poulet désossés","~2 kg (4,4 lb)","viande"),I("sauceTomate","Sauce tomate","1 pot de 680 ml","epicerie"),I("coco","Lait de coco","2 boîtes","epicerie"),I("beurre","Beurre","¼ tasse","laitier"),I("oignons","Oignons","1","legume"),I("epicesCari","Garam masala ou cari doux","1 c. à soupe","epicerie"),I("riz","Riz","6 tasses","epicerie"),I("naan","Pains naan","2 paquets (500 g)","boulangerie")],s:["Couper le poulet en cubes, dorer dans le beurre avec l'oignon","Ajouter les épices douces (1 c. à soupe pour 2 kg, pas de piment), la sauce tomate et le lait de coco","Mijoter 20 min; servir sur le riz avec les naans chauds"]},
 {id:"patesPoulet",fast:1,n:"Pâtés au poulet et crudités",i:[I("patePoulet","Pâtés au poulet Irrésistible (600-635 g)","4","surgele"),I("carottes","Carottes","1 lb","legume"),I("concombres","Concombres Serres Toundra","2","legume")],s:["Four selon l'emballage (≈ 45-60 min), pas besoin de rien préparer","Couper carottes et concombres en bâtonnets","Servir avec ketchup aux fruits ou betteraves; restes pour les lunchs"]},
+{id:"crapaudine",n:"Poulet en crapaudine, petites patates et brocoli",i:[I("crapaudine","Poulets en crapaudine Irrésistible (≈ 1,3 kg)","3","viande"),I("petitesPatates","Petites pommes de terre","6 lb (2 sacs)","legume"),I("brocoli","Brocoli","2","legume")],s:["Poulets à plat sur 2 plaques, petites patates coupées en deux autour (huile, sel, paprika)","Four 400 °F, 50-60 min, jusqu'à 74 °C à cœur","Brocoli vapeur 5 min; effilocher les restes de poulet pour les lunchs"]},
+{id:"tourtiereBesson",fast:1,n:"Tourtières Besson et crudités",i:[I("tourtBesson","Tourtières Besson non cuites congelées (900 g)","3","besson"),I("carottes","Carottes","1 lb","legume"),I("concombres","Concombres Serres Toundra","2","legume")],s:["Directement du congélo au four, selon l'étiquette Besson (≈ 375-400 °F, 1 h à 1 h 15) : 5 min de travail","Pendant ce temps, couper carottes et concombres en bâtonnets","Servir avec ketchup aux fruits ou betteraves; les restes font les lunchs"]},
 {id:"pizzaJambon",n:"Pizza maison jambon-fromage",i:[I("pateePizza","Croûtes à pizza Chef Dumas","2 paquets (580 g)","surgele"),I("saucePizza","Sauce tomate (sauce à pizza)","1 pot de 680 ml","epicerie"),I("jambon","Jambon fumé tranché","675 g","viande"),I("mozza","Fromage mozzarella","1 kg","laitier"),I("poivrons","Poivrons doux","2","legume")],s:["Déposer les croûtes sur les plaques","Sauce, jambon en dés, poivrons (sur la moitié pour les difficiles), mozzarella","Four 450 °F, 12-15 min"]},
-{id:"flamingoPatates",fast:1,n:"Poulet pané, quartiers de patates et crudités",i:[I("croquettes","Portions de poulet panées surgelées","4 boîtes (600-680 g)","surgele"),I("patates","Pommes de terre","5 lb (1 sac)","legume"),I("carottes","Carottes","1 lb","legume"),I("concombres","Concombres Serres Toundra","2","legume"),I("mielMoutarde","Sauce miel-moutarde","1","epicerie")],s:["Patates en quartiers, huile et paprika, four 425 °F 35 min","Ajouter le poulet pané les 20 dernières minutes","Crudités et miel-moutarde pour tremper"]},
+{id:"flamingoPatates",fast:1,n:"Poulet pané, quartiers de patates et crudités",i:[I("croquettes","Portions de poulet panées St-Hubert","3 boîtes (550-600 g)","surgele"),I("patates","Pommes de terre","5 lb (1 sac)","legume"),I("carottes","Carottes","1 lb","legume"),I("concombres","Concombres Serres Toundra","2","legume"),I("mielMoutarde","Sauce miel-moutarde","1","epicerie")],s:["Patates en quartiers, huile et paprika, four 425 °F 35 min","Ajouter le poulet pané les 20 dernières minutes","Crudités et miel-moutarde pour tremper"]},
 {id:"qCroquettes",fast:1,n:"Croquettes de poulet et frites (congélateur)",i:[I("croquettes","Croquettes de poulet surgelées","2 boîtes","surgele"),I("frites","Frites surgelées","2 sacs","surgele"),I("concombres","Concombres Serres Toundra","2","legume")],s:["Four 425 °F, croquettes et frites sur la même plaque (≈ 15 min)","Couper les concombres","Servir avec ketchup ou miel-moutarde"]},
 {id:"qQuesadillas",fast:1,n:"Quesadillas au poulet rôti",i:[I("pouletBBQ","Poulet rôti du comptoir","2","viande"),I("tortillas","Tortillas","2 paquets","boulangerie"),I("fromageRape","Fromage râpé","1","laitier"),I("poivrons","Poivrons","1","legume")],s:["Effilocher le poulet","Garnir les tortillas de poulet, poivrons et fromage, plier","Poêle 2-3 min par côté, couper en pointes"]},
 {id:"qGrilled",fast:1,n:"Grilled cheese et soupe aux tomates",i:[I("painTranche","Pain tranché","2 pains","boulangerie"),I("fromageTr","Fromage en tranches","1","laitier"),I("soupeTomate","Soupe aux tomates","1 boîte","epicerie"),I("beurre","Beurre","1","laitier")],s:["Chauffer la soupe","Beurrer le pain, une tranche de fromage, poêle 3 min par côté","Servir avec crudités"]},
@@ -177,11 +182,11 @@ const R=[
 // Viandes : jamais au Maxi ni à l'IGA. Metro ou Salaison Besson (spécial vérifié ou prix estimé)
 const MEATK=[...new Set(R.flatMap(r=>r.i.filter(x=>x.r==="viande").map(x=>x.k)))];
 MEATK.forEach(k=>{if(!(P[k]&&(P[k][0]==="Metro"||P[k][0]==="Chez Besson")))P[k]=["Chez Besson",null,0]});
-const QUICK=["patesPoulet","qCroquettes","qQuesadillas","qGrilled","qPizzaSurg","hotdogs","tourtiereSH","flamingoPatates"];
+const QUICK=["tourtiereBesson","patesPoulet","qCroquettes","qQuesadillas","qGrilled","qPizzaSurg","hotdogs","tourtiereSH","flamingoPatates"];
 const DAYS=["Lundi","Mardi","Mercredi","Jeudi","Vendredi","Samedi","Dimanche"];
-const DEF=["pouletErable","macaroni","sautePoulet","porcRiz","patesPoulet","pouletPouletPizza","thai"];
+const DEF=["pouletCesar","qQuesadillas","crapaudine","poutine","tourtiereBesson","flamingoPatates","spaghetti"];
 const STORES=["Maxi","IGA","Metro","Chez Besson","Costco"];
-const KEY="epicerie-v1",WEEK="2026-W48";
+const KEY="epicerie-v1",WEEK="2026-W49";
 let S=JSON.parse(localStorage.getItem(KEY)||"null")||{wk:WEEK,menu:DEF.slice(),checked:{},like:{},ban:{},tab:"e"};
 // Nouvelle semaine de circulaires : on repart du menu de la semaine, liste et prép décochées (favoris et exclusions conservés)
 if(S.wk!==WEEK){S={wk:WEEK,menu:DEF.slice(),checked:{},prep:{},like:S.like||{},ban:S.ban||{},tab:S.tab||"e",pantry:S.pantry||{},budget:S.budget,busy:S.busy||{}};Object.keys(S.busy).forEach(d=>{if(S.busy[d]&&!QUICK.includes(S.menu[d])){const q=QUICK.find(id=>!S.menu.includes(id)&&!S.ban[id]);if(q)S.menu[d]=q}})}
@@ -189,41 +194,42 @@ const save=()=>localStorage.setItem(KEY,JSON.stringify(S));
 // Si une ancienne version a laissé un repas inconnu, on revient au menu par défaut pour ce jour
 if(!Array.isArray(S.menu)||S.menu.length!==7)S.menu=DEF.slice();
 S.menu=S.menu.map((id,d)=>R.some(r=>r.id===id)?id:DEF[d]);S.checked=S.checked||{};S.like=S.like||{};S.ban=S.ban||{};S.pantry=S.pantry||{};S.extra=S.extra||[];S.busy=S.busy||{};if(S.budget==null||(S.budget==250&&!S.bv375)){S.budget=375;S.bv375=1;}S.shop=null;
-const C={patePoulet:32.00,filetPorc:{"4 (~2 kg)":25.98,"3":19.49},pilons:30.79,cotelettes:26.37,pouletHache:{"4 × 454 g":27.96},boeufHache:{"3 lb":14.91,"2 lb":9.94},poitrines:{"3 kg":46.23,"1,5 kg":23.12,"2,5 kg":38.53,"2 kg":30.82,"1 kg":15.41},hautsCuisse:{"2 kg":39.64,"1 kg":19.82,"2,5 kg":49.55},jambon:11.99,saucisses:5.97,pouletBBQ:{"2":29.98},croquettes:{"4 boîtes (600-680 g)":59.96,"2 boîtes":29.98},painTranche:{"3 pains":12.00,"2 pains":8.00},pizzaSurg:10.41,cuisses:39.59,patates:{"10 lb":4.00,"10 lb (1 sac)":4.00,"10 lb (2 sacs)":8.00,"5 lb (1 sac)":4.00,"5 lb":4.00,"6 lb (2 sacs)":4.00,"2 lb":2.99},carottes:1.98,oignons:0.99,coco:{"2 boîtes":5.98,"3 boîtes":8.97},cariRouge:4.49,epicesCari:3.99,poivrons:11.98,brocoli:{"2":4.98,"1":2.49},riz:10.00,bouillon:1.69,soya:3.99,tourtiereSH:36,concombres:{"2":4.58,"3":6.87},erable:5.97,sauceBesson:{"~2 L":16,"~1,5 L":12},spaghetti:{"1,8 kg":4.98,"900 g":2.49},lomein:11.96,celeri:3.99,hoisin:3.79,eggrolls:20.00,bbq:3.00,frites:{"3 sacs (800 g)":9.00,"2 sacs":6.00,"4 sacs (800 g)":12.00},sauceBrune:{"1 sachet":1.25,"3 sachets":3.75},fromageGrains:{"1 sac":8.99,"1 kg":17.99},macaronis:4.98,tomates:3.32,soupeTomate:0.67,mozza:{"1 kg":12.00,"700 g":12.00,"500 g":6.00,"2 sacs (≈ 1,2 kg)":12.00},oeufs:8.37,chapelure:2.49,farine:3.99,mielMoutarde:3.99,lasagnes:7.98,ricotta:10,porcHache:{"3 lb":17.97,"2 lb":11.98},pateTarte:3.99,painsHotdog:7.98,chou:2.25,nouillesRiz:10.47,sauceThai:9.98,sauceTao:9.98,fecule:4.99,pouletEntier:{"3":49.50,"2":33.00},beurre:4.77,tortillas:12.98,cremeSure:3.99,fromageRape:5.99,mais:{"3 boîtes (2 en crème + 1 en grains)":4.65,"2 boîtes":3.10,"1 boîte":1.55},souvlaki:4.99,tzatziki:5.49,pitas:3.00,laitue:{"2":5.98,"1":2.99},cesar:3.00,epaulePorc:17.60,painsBurger:7.98,fromageTr:3.33,haricots:3.32,teriyaki:7.98,pateePizza:10.00,saucePizza:2.97,sauceTomate:2.50,naan:9.98,lait:14.97};
+const C={crapaudine:47.20,tourtBesson:32.97,petitesPatates:1.98,patePoulet:40.00,filetPorc:{"4 (~2 kg)":26.41,"3":19.81},pilons:30.79,cotelettes:44.01,pouletHache:{"4 × 454 g":27.96},boeufHache:{"3 lb":20.97,"2 lb":13.98},poitrines:{"3 kg":59.46,"1,5 kg":29.73,"2,5 kg":49.55,"2 kg":39.64,"1 kg":19.82},hautsCuisse:{"2 kg":39.64,"1 kg":19.82,"2,5 kg":49.55},jambon:9.99,saucisses:5.97,pouletBBQ:{"2":25.00},croquettes:{"3 boîtes (550-600 g)":29.97,"4 boîtes (600-680 g)":39.96,"2 boîtes":19.98},painTranche:{"3 pains":9.00,"2 pains":6.00},pizzaSurg:10.41,cuisses:39.59,patates:{"10 lb":4.88,"10 lb (1 sac)":4.88,"10 lb (2 sacs)":9.76,"5 lb (1 sac)":4.88,"5 lb":4.88,"6 lb (2 sacs)":4.88,"2 lb":4.88},carottes:2.48,oignons:2.48,coco:{"2 boîtes":5.98,"3 boîtes":8.97},cariRouge:4.49,epicesCari:3.99,poivrons:5.88,brocoli:{"2":2.96,"1":1.48},riz:3.99,bouillon:1.99,soya:3.99,tourtiereSH:35.96,concombres:{"2":4.58,"3":6.87},erable:5.97,sauceBesson:{"~2 L":16,"~1,5 L":12},spaghetti:{"3 paquets (≈ 2,2 kg)":2.94,"1,8 kg":2.94,"900 g":1.96},lomein:11.96,celeri:3.99,hoisin:3.79,eggrolls:20.00,bbq:4.29,frites:{"3 sacs (800 g)":8.64,"2 sacs":5.76,"4 sacs (800 g)":11.52},sauceBrune:{"1 sachet":1.66,"3 sachets":4.98},fromageGrains:{"1 sac":8.99,"1 kg":17.99},macaronis:1.96,tomates:3.32,soupeTomate:0.67,mozza:{"1 kg":11.76,"700 g":11.76,"500 g":5.88,"2 sacs (≈ 1,2 kg)":11.76},oeufs:11.76,chapelure:5.99,farine:3.99,mielMoutarde:3.99,lasagnes:7.98,ricotta:10,porcHache:{"3 lb":17.97,"2 lb":11.98},pateTarte:3.99,painsHotdog:7.98,chou:2.37,nouillesRiz:10.47,sauceThai:9.98,sauceTao:9.98,fecule:4.99,pouletEntier:{"3":59.39,"2":39.59},beurre:4.99,tortillas:2.00,cremeSure:3.99,fromageRape:5.88,mais:{"3 boîtes (2 en crème + 1 en grains)":4.65,"2 boîtes":3.10,"1 boîte":1.55},souvlaki:4.99,tzatziki:5.49,pitas:3.98,laitue:{"1 paquet":5.99,"2":11.98,"1":5.99},cesar:3.25,epaulePorc:17.60,painsBurger:7.98,fromageTr:3.99,haricots:3.98,teriyaki:7.98,pateePizza:10.00,saucePizza:2.97,sauceTomate:2.97,naan:11.00,lait:14.64};
 
 // Articles en un seul format partagé entre recettes (on n'achète qu'un contenant)
 const ONE=new Set(["carottes","oeufs","erable","soya","bouillon","riz","cariRouge","farine","fecule","chapelure","beurre","oignons","epicesCari","celeri","poivrons","bbq","hoisin","cremeSure","fromageRape","soupeTomate"]);
 // Déjeuners de la semaine (toujours dans la liste)
-const BASE=[["lait","Lait 2 L","3 × 2 L","laitier"],["painTranche","Pain tranché (déjeuners)","3 pains","boulangerie"],["oeufs","Œufs (déjeuners)","3 douzaines","laitier"]];
+const BASE=[["lait","Lait 2 L","3 × 2 L","laitier"],["painTranche","Pain tranché (déjeuners)","3 pains","boulangerie"],["oeufs","Œufs (déjeuners)","2 × 18","laitier"]];
 // Collations et réserves : [clé, magasin, prix, nom, rayon, qté, coût, 📦 vaut la peine de stocker, coché par défaut, note]
 const SNK=[
-["miniChristie","Maxi","1,88 $ / 144-200 g","Mini biscuits Christie","collation","2",3.76,1,1,"Format lunch · se garde"],
-["pattesOurs","Maxi","2,50 $ / 168-210 g","Biscuits Pattes d'ours Dare (ou Whippet, Maxi Fruits)","collation","2",5.00,1,1,"Metro : 2,49 $"],
-["gogo","Maxi","3,50 $ / 4 × 90 ml","Compotes à presser PC","collation","1",3.50,0,1,"Gogo Squeez 12 × 90 g : 9,98 $ au Maxi"],
-["clementines","Maxi","5,99 $ / 4 lb","Clémentines 4 lb","collation","1 sac",5.99,0,1,"Metro : 4,99 $ / 3 lb (3,99 $ membre)"],
-["vachon","IGA","3,99 $","Petits gâteaux Vachon (6 ou 12)","collation","1 boîte",3.99,0,0,"Rég. 4,99 $"],
-["bBretonne","Maxi","5,00 $ / 500 g","Biscuits La Petite Bretonne 500 g","collation","1",5.00,1,0,"Gros format"],
-["bDareIGA","IGA","3,29 $ / 280-310 g","Biscuits Dare","collation","2",6.58,1,0,""],
-["bIrresistible","Metro","9,99 $ / 700 g","Biscuits Irrésistible 700 g","collation","1",9.99,1,0,"Rég. 11,99 $ · gros format"],
-["berman","Maxi","2,99 $ / 200 g","Biscuits enrobés de caramel Berman","collation","1",2.99,0,0,""],
-["croissantsPB","Maxi","3,55 $ / 320-400 g","Micro croissants ou chocolatines La Petite Bretonne","collation","1",3.55,0,0,""],
-["muffins","Maxi","4,77 $ / 12","Mini muffins PC","collation","1",4.77,0,0,""],
-["bDare","Maxi","2,25 $ / 100-225 g","Craquelins Dare","collation","2 paquets",4.50,1,0,"Se garde"],
-["yop","Maxi","10,50 $ / 12 × 200 ml","Yogourt à boire Yop","collation","1",10.50,0,0,""],
-["cereales","Maxi","2,97 $ / 300-430 g","Céréales General Mills","collation","2 boîtes",5.94,1,0,"Kellogg's 3,50 $ au Maxi"],
-["tarteBesson","Chez Besson","8,99 $","Tarte aux framboises 9 po Besson","collation","1",8.99,0,0,"Spécial du 23 au 28 nov. : d'ici sam. 28 (fermé dim.)"],
-["rBoeuf","Metro","4,97 $/lb","Bœuf haché maigre de plus (congélo)","reserve","3 lb",14.91,1,0,"Rég. 9,79 $/lb · se congèle"],
-["rPorcCot","Metro","2,99 $/lb","Côtelettes de porc désossées de plus (congélo)","reserve","~2 kg",13.19,1,0,"Rég. 7,49 $/lb"],
-["rPorcHache","Chez Besson","2,99 $/lb","Porc haché maigre Besson (congélo)","reserve","2 lb",5.98,1,0,"Spécial du 23 au 28 nov. : d'ici sam. 28 (fermé dim.)"],
-["rPate","Metro","2 pour 16 $","Pâtés au poulet Irrésistible de plus (congélo)","reserve","2",16.00,1,0,"Souper de secours"],
-["rBeurre","IGA","4,77 $ / 454 g","Beurre Compliments de plus (congélo)","reserve","2",9.54,1,0,"Rég. 6,49 $ · se congèle"],
-["rTomates","Maxi","1,66 $ / 796 ml","Tomates en conserve Unico","reserve","4",6.64,1,0,""],
-["rHaricots","Maxi","1,66 $ / 540 ml","Légumineuses Unico (pour un chili)","reserve","4",6.64,1,0,""],
-["rSoupe","Maxi","0,67 $ / 284 ml","Soupes aux tomates Aylmer","reserve","6 boîtes",4.02,1,0,"Grilled cheese de secours"],
-["rPates","IGA","0,99 $","Pâtes Compliments","reserve","4",3.96,1,0,"Prix membre Scène+ · format non indiqué"],
-["rPateTarte","Metro","3,99 $ / 1 kg","Pâte à tarte Chef Dumas (ou autre marque annoncée)","reserve","1",3.99,1,0,"Rég. 7,49 $ · se congèle"],
-["rKetchup","Metro","4,97 $","Ketchup Heinz","reserve","1",4.97,1,0,"Format non indiqué"],
-["rCoco","Metro","2,99 $ / 398 ml","Lait de coco Haiku","reserve","2",5.98,1,0,"2,49 $ membre Metro & Moi · pour le poulet au beurre si ça te tente"]];
+["bLeclerc","Maxi","2,88 $ / 200-350 g","Biscuits Leclerc","collation","2",5.76,1,1,"Se garde · bon pour les lunchs"],
+["bChristie","IGA","2,99 $ / 224-303 g","Biscuits Christie","collation","2",5.98,1,1,"Rég. 4,49-4,69 $"],
+["clementines","Maxi","5,98 $ / 4 lb","Clémentines 4 lb","collation","1 sac",5.98,0,1,"IGA : 3,99 $ / 1,8 kg (prix membre Scène+)"],
+["compote","Maxi","1,48 $ / 620 ml","Compote de pommes Sans nom 620 ml","collation","2",2.96,0,0,""],
+["galetteBesson","Chez Besson","5,79 $ / 8 un.","Galettes avoine et chocolat Besson (8)","collation","1",5.79,0,0,"Spécial du 30 nov. au 5 déc. : d'ici sam. 5 (fermé dim.)"],
+["gogo","Maxi","9,98 $ / 12 × 90 g","Compotes à presser GoGo Squeez","collation","1",9.98,0,0,""],
+["muffins","Maxi","4,00 $","Mini muffins PC","collation","1",4.00,0,0,""],
+["croissantsPB","Maxi","3,88 $ / 320-400 g","Micro croissants ou chocolatines La Petite Bretonne","collation","1",3.88,0,0,"Metro : 5,79 $"],
+["madeleines","Maxi","3,88 $ / 280 g","Madeleines La Petite Bretonne","collation","1",3.88,0,0,""],
+["bDareIGA","IGA","4,99 $ / 392-575 g","Biscuits Dare format familial","collation","1",4.99,1,0,"Rég. 5,99-8,49 $ · gros format"],
+["bSaraLee","Maxi","4,00 $ / 300 g","Biscuits Sara Lee 300 g","collation","1",4.00,0,0,""],
+["rk","Maxi","2,88 $","Carrés Rice Krispies ou barres Nutri-Grain Kellogg's","collation","1",2.88,0,0,""],
+["muffinMax","IGA","2,99 $ / 140-223 g","Barres Leclerc MuffinMax","collation","1",2.99,0,0,"Rég. 3,69-4,79 $"],
+["yop","IGA","0,88 $","Yogourt à boire Yoplait","collation","6",5.28,0,0,"Rég. 1,49 $"],
+["craquelins","IGA","2,47 $ / 142-156 g","Craquelins Christie Town House ou Cheez-It","collation","2",4.94,1,0,"Rég. 3,49 $"],
+["cereales","Metro","3,33 $","Céréales Kellogg's ou General Mills","collation","2 boîtes",6.66,1,0,"Format non indiqué · se garde"],
+["rPorcRoti","Chez Besson","2,99 $/lb","Rôti de cuisse de porc Besson (congélo)","reserve","~2 kg",13.18,1,0,"Spécial du 30 nov. au 5 déc. : d'ici sam. 5 (fermé dim.)"],
+["rSaucBesson","Chez Besson","5,44 $/lb","Saucisses porc et bœuf Besson (congélo)","reserve","2 lb",10.88,1,0,"Spécial du 30 nov. au 5 déc. : d'ici sam. 5"],
+["rPateViande","Chez Besson","8,99 $","Pâté à la viande Besson 9 po (congélo)","reserve","1",8.99,1,0,"Souper de secours · d'ici sam. 5"],
+["rPorcEpaule","Metro","3,99 $/lb","Rôti d'épaule picnic de porc (congélo, porc effiloché)","reserve","~2 kg",17.60,1,0,"Rég. 4,99 $/lb"],
+["rTourtSH","Metro","8,99 $ / 675-825 g","Tourtières St-Hubert (congélo)","reserve","2",17.98,1,0,"Souper de secours"],
+["rBeurre","Metro","4,99 $","Beurre Selection de plus (congélo)","reserve","2",9.98,1,0,"4,44 $ membre Metro & Moi · se congèle"],
+["rPates","Maxi","0,98 $ / 700-750 g","Pâtes Primo","reserve","6",5.88,1,0,"Se garde longtemps"],
+["rClassico","IGA","2,97 $ / 410-600 ml","Sauce pour pâtes Classico","reserve","3",8.91,1,0,""],
+["rTortillas","Maxi","1,00 $ / 610 g","Tortillas POM de plus (congélo)","reserve","2",2.00,1,0,"Rég. 2,00 $ · se congèlent"],
+["rHaricots","IGA","1,99 $ / 540 ml","Légumineuses Primo (pour un chili)","reserve","4",7.96,1,0,"Rég. 2,59 $"],
+["rKetchup","IGA","4,49 $","Ketchup Compliments","reserve","1",4.49,1,0,"Rég. 4,99-5,99 $"],
+["rRiz","Metro","3,99 $","Riz Selection","reserve","1",3.99,1,0,"Format non indiqué"]];
 
 SNK.forEach(([k,st,pr,n,r,q,c,stk,df,no])=>{P[k]=[st,pr,pr?1:0,no];C[k]=c});
 if(!S.snk){S.snk={};SNK.forEach(x=>{if(x[8])S.snk[x[0]]=1})}
@@ -264,7 +270,7 @@ g.forEach(x=>{if(x.extra){const id=x.k.slice(1);h+=`<div class="it${S.checked[x.
 const ns=SNK.filter(x=>S.snk[x[0]]).length,sg=(t,f)=>`<div class="ry" style="padding-left:0">${t}</div>`+SNK.filter(f).map(([k,st,pr,n,r,q,c,stk])=>`<div class="it${S.snk[k]?" on":""}" style="padding:8px 0;min-height:44px" onclick="snk('${k}')"><span class="ck"></span><span class="nm">${n}${stk?" 📦":""}<br><span class="q">${st} · ${q}</span></span><span class="pr${pr?" sp":""}">${pr||`<span class="est">≈ ${$f(c)}</span>`}</span></div>`).join("");
 h+=`<details class="pan snk"><summary>Collations et réserves${ns?` · ${ns} dans la liste`:""}</summary><p class="q" style="margin:0 0 6px">Coche ce que tu veux : ça s'ajoute à la liste du bon magasin. 📦 = bon prix pour faire des réserves.</p>${sg("Collations sucrées et lunchs",x=>x[4]==="collation")}${sg("Réserves 📦 (garde-manger et congélo)",x=>x[4]==="reserve")}</details>`;
 const nv=L.filter(x=>!x.pr).map(x=>x.n),nt=L.filter(x=>x.no).map(x=>`<li>${x.n} : ${x.no}</li>`).join("");
-h+=`<details><summary>Détails et prix à confirmer</summary><ul><li>Spéciaux valides du jeu. 26 nov. au mer. 2 déc. Tout acheter d’ici mercredi le 2; hauts de cuisse de samedi-dimanche au congélateur.</li><li>Pas de spécial sur les poitrines cette semaine : hauts de cuisse de poulet désossés à 8,99 $/lb au Metro (rég. 9,49 $) pour le teriyaki, la pizza et le poulet thaï.</li><li>Au Metro : pilons 3,99 $/lb, bœuf haché maigre 4,97 $/lb (rég. 9,79 $), côtelettes de porc désossées 2,99 $/lb, pâtés au poulet Irrésistible 2 pour 16 $.</li><li>Chez Besson : spéciaux valides du 23 au 28 nov. seulement (porc haché 2,99 $/lb, tarte aux framboises 8,99 $…), donc jusqu’au sam. 28, fermé le dimanche. Spéciaux du 30 nov. pas encore publiés. Rien de Besson au menu cette semaine.</li><li>Pain tranché, pâte de cari et concombres Serres Toundra : aucun spécial trouvé, prix estimés.</li><li>Coût estimé : prix de circulaire × quantités, arrondi. Les montants gris « ≈ » sont des estimations de prix courant au Québec (aucun prix vérifié). Jamais exact.</li><li>✿ = prix vu en circulaire (prix Québec, à confirmer en succursale). 📦 = vaut la peine de faire des réserves.</li><li>Chez Besson : fermé le dimanche.</li><li>Metro Plus D. Boutin, 99, 8e Avenue.</li><li>Costco : optionnel, rien au menu cette semaine.</li>${nv.length?`<li>Prix non vérifiés : ${nv.join(", ")}.</li>`:""}${nt}</ul></details>`;
+h+=`<details><summary>Détails et prix à confirmer</summary><ul><li>Spéciaux Maxi, IGA et Metro valides du jeu. 3 au mer. 9 déc. : tout acheter d’ici mercredi le 9 (poitrines de jeudi au congélo ou au plus froid). Le poulet cuit des quesadillas : l’acheter lundi ou mardi.</li><li>Chez Besson : spéciaux valides du lun. 30 nov. au sam. 5 déc. (tourtières 10,99 $, rôti de cuisse de porc 2,99 $/lb, saucisses porc et bœuf 5,44 $/lb, galettes avoine-chocolat 5,79 $…) : tourtières à prendre d’ici samedi le 5 (fermé le dimanche). Spéciaux de la semaine du 7 déc. pas encore publiés. Sauce spaghetti Besson : samedi.</li><li>Au Metro : poitrines de poulet 8,99 $/lb (presque le prix régulier, aucun vrai spécial poitrines), poulet en crapaudine Irrésistible 5,49 $/lb, poulet cuit Naturalia 2 pour 25 $, poulet pané St-Hubert 9,99 $.</li><li>Au Maxi : tortillas POM 1,00 $, pâtes Primo 0,98 $, mozzarella 5,88 $, œufs 18 à 5,88 $, lait 2 L 4,88 $.</li><li>Fromage en grains, sauce Besson, miel-moutarde et concombres Serres Toundra : aucun spécial trouvé, prix estimés.</li><li>Coût estimé : prix de circulaire × quantités, arrondi. Les montants gris « ≈ » sont des estimations de prix courant au Québec (aucun prix vérifié). Jamais exact.</li><li>✿ = prix vu en circulaire (prix Québec, à confirmer en succursale). 📦 = vaut la peine de faire des réserves.</li><li>Chez Besson : fermé le dimanche.</li><li>Metro Plus D. Boutin, 99, 8e Avenue.</li><li>Costco : optionnel, rien au menu cette semaine.</li>${nv.length?`<li>Prix non vérifiés : ${nv.join(", ")}.</li>`:""}${nt}</ul></details>`;
 const np=PANTRY.filter(([k])=>S.pantry[k]).length;h+=`<details class="pan"><summary>Garde-manger${np?` · ${np} déjà à la maison`:""}</summary><p class="q" style="margin:0 0 6px">Coche ce que tu as déjà : ça sort de la liste et du coût.</p>${PANTRY.map(([k,n])=>`<div class="it${S.pantry[k]?" on":""}" style="padding:8px 0;min-height:44px" onclick="pan('${k}')"><span class="ck"></span><span class="nm">${n}</span></div>`).join("")}</details>`;
 h+='<button type="button" class="btn" onclick="reset()">Tout décocher</button>';return h}
 function deals(r){const d=r.i.filter(x=>P[x.k]&&P[x.k][2]);return `<div class="dl">${d.length?"✿ "+d.length+(d.length>1?" spéciaux":" spécial")+" en circulaire":""}</div>`}
@@ -274,7 +280,7 @@ S.menu.forEach((id,d)=>{const r=byId(id);h+=`<section class="card" data-day="${d
 <div class="acts"><button type="button" class="ch" onclick="chg(${d})">↻ Changer ce repas</button><button type="button" class="lk${S.like[id]?" on":""}" onclick="lk('${id}')" aria-label="Favori">♡</button><button type="button" onclick="ban(${d})" aria-label="Ne plus proposer">✕</button><button type="button" class="bz${S.busy[d]?" on":""}" onclick="busy(${d})" aria-label="Soir pressé" title="Soir pressé">⚡</button></div>${S.busy[d]?'<div class="dl" style="padding-bottom:16px;margin-top:-10px">⚡ Soir pressé : repas rapide ou du congélateur</div>':""}</section>`});
 const b=Object.keys(S.ban);if(b.length)h+=`<div class="note">Exclues : ${b.map(i=>byId(i).n).join(", ")} · <a href="#" style="color:var(--ac)" onclick="S.ban={};save();draw();return false">tout réactiver</a></div>`;return h}
 
-const MEAT=["cuisses","pilons","poitrines","hautsCuisse","pouletHache","boeufHache","porcHache","cotelettes","filetPorc","epaulePorc","pouletEntier","saucisses"];
+const MEAT=["crapaudine","cuisses","pilons","poitrines","hautsCuisse","pouletHache","boeufHache","porcHache","cotelettes","filetPorc","epaulePorc","pouletEntier","saucisses"];
 const DA=["lun.","mar.","mer.","jeu.","ven.","sam.","dim."];
 function prep(){const use={};S.menu.forEach((id,d)=>byId(id).i.forEach(x=>{(use[x.k]=use[x.k]||{n:x.n,q:[],d:[]});use[x.k].q.push(x.q);if(!use[x.k].d.includes(d))use[x.k].d.push(d)}));
 const T=[],has=k=>use[k],days=ks=>[...new Set(ks.flatMap(k=>use[k]?use[k].d:[]))].sort(),add=(id,o,t,min,ks)=>{const d=days(ks);if(d.length)T.push({id,o,t,min,d})};
@@ -310,17 +316,17 @@ async function shareApp(){const u=APP_URL||(/^https?:/.test(location.href)?locat
 const f=new File([SRC],"epicerie.html",{type:"text/html"});if(navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f],title:"Notre épicerie"});return}catch(e){if(e.name==="AbortError")return}}
 const a=document.createElement("a");a.href=URL.createObjectURL(f);a.download="epicerie.html";a.click();toast("Fichier téléchargé")}
 const EMAIL="laboucherierenel@mail.grokbot.com";// adresse courriel de Renel pour les notes (à remplir)
-function rN(){return `<section class="card" style="padding:22px"><div class="sl">Pour Renel</div><p class="q" style="margin:6px 0 14px">Ce qui accroche : formats, quantités, repas à changer…</p><textarea id="nt" placeholder="Ex. : j'ai pris un paquet de 30 œufs, 2 de X ça fait pas de sens…" oninput="S.notes=this.value;svD()" onblur="save()">${(S.notes||"").replace(/</g,"&lt;")}</textarea></section>
+function rN(){return `<section class="card" style="padding:22px"><div class="sl">Pour Renel</div><p class="q" style="margin:6px 0 14px">Ce qui accroche : formats, quantités, repas à changer…</p><textarea id="nt" placeholder="Ex. : j'ai pris un paquet de 30 œufs, 2 de X ça fait pas de sens…" oninput="S.notes=this.value;svD()" onblur="save()">${(S.notes||"").replace(/</g,"<")}</textarea></section>
 ${EMAIL?'<button type="button" class="btn main" onclick="mailNotes()">Envoyer mes notes à Renel</button>':""}<button type="button" class="btn${EMAIL?"":" main"}" onclick="shareNotes()">Partager les notes</button>
 <section class="card" id="renelc" style="padding:22px"><div class="sl">Renel le boucher</div><p class="q" style="margin:6px 0 10px">« Grrr, ark twaa… Encore toé? Envoye-moé des photos de tes vieilles factures pis tes menus habituels, les repas que ta gang aime. Comme ça tu traîneras moins dans mon magasin… avant de me voler mes barres de chocolat. Heu heu. »</p>
-<textarea id="mh" placeholder="Mes menus habituels : poulet, spaghetti, lasagne…" oninput="S.habit=this.value;save()">${(S.habit||"").replace(/</g,"&lt;")}</textarea>
+<textarea id="mh" placeholder="Mes menus habituels : poulet, spaghetti, lasagne…" oninput="S.habit=this.value;save()">${(S.habit||"").replace(/</g,"<")}</textarea>
 ${EMAIL?'<button type="button" class="btn main" id="fact" onclick="mailFact()">Envoyer mes factures à Renel</button>':""}</section>`}
 let _st;function svD(){clearTimeout(_st);_st=setTimeout(save,300)}
 const FSUBJ="Factures pour Renel";
 function factURL(){let b=`Grrr, joins les photos de tes vieilles factures d'épicerie ici (trombone ou 📎).\n\nMes menus habituels / repas que la famille aime :\n${S.habit||"(écris-les ici)"}\n`;b=b.replace(/\r?\n/g,"\r\n");return `mailto:${EMAIL}?subject=${encodeURIComponent(FSUBJ)}&body=${encodeURIComponent(b)}`}
 function mailFact(){location.href=factURL()}
 function notesBody(){return `${S.notes||"(aucune note)"}${S.habit?"\n\nMes menus habituels :\n"+S.habit:""}\n\nNouveauté (${NOV.c}) : ${S.nov==="oui"?"oui, ça me tente":S.nov==="non"?"non merci":"pas encore répondu"}\n\n— Envoyé le ${new Date().toLocaleString("fr-CA")}\n\nMenu courant :\n${S.menu.map((id,d)=>DAYS[d]+" : "+byId(id).n).join("\n")}`}
-const NSUBJ="Notes épicerie – semaine du 30 nov.";
+const NSUBJ="Notes épicerie – semaine du 7 déc.";
 function mailURL(){let b=notesBody().replace(/\r?\n/g,"\r\n");const MAX=1800;if(encodeURIComponent(b).length>MAX){while(encodeURIComponent(b).length>MAX-60)b=b.slice(0,-50);b+="…\r\n(notes coupées : utilise « Partager les notes » pour le texte complet)"}return `mailto:${EMAIL}?subject=${encodeURIComponent(NSUBJ)}&body=${encodeURIComponent(b)}`}
 function mailNotes(){location.href=mailURL()}
 async function shareNotes(){const t=NSUBJ+"\n\n"+notesBody();if(navigator.share){try{await navigator.share({title:NSUBJ,text:t});return}catch(e){if(e.name==="AbortError")return}}copyT(t,"Notes copiées ♡")}
